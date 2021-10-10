@@ -7,9 +7,10 @@ If the program crashed with the exception: “Database error,” it is an intern
 
 ### **Requested data**
 
- 1. HTTP method: POST
- 2. User login
- 3.  User password
+ 1. URL: "(your url)/user/login"
+ 2. HTTP method: POST
+ 3. User login
+ 4. User password
 
 ### **Example**
 
@@ -36,17 +37,18 @@ _Status code:_  _Unauthorized – 401_
 _Reply:_
 ```
 {
-		"what": "Invalid login or password"
+	"what": "Invalid login or password"
 }
 ```
 
-## **RequestSignUp "(your url)/user/sign_up"**
+## **RequestSignUp**
 
 ### **Requested data**
 
- 1. HTTP method: POST
- 2. User login
- 3.  User password
+ 1. URL: "(your url)/user/sign_up"
+ 2. HTTP method: POST
+ 3. User login
+ 4. User password
 
 ### **Example**
 
@@ -78,14 +80,15 @@ _Reply:_
 }
 ```
 
-## **RequestSendMessages "(your url)user/send_message"**
+## **RequestSendMessages **
 
 ### **Requested data**
 
- 1. HTTP method: PUT
- 2. User message
- 3. Sender
- 4. Chat
+ 1. URL: "(your url)user/send_message"
+ 2. HTTP method: PUT
+ 3. User message
+ 4. Sender
+ 5. Chat
 
 ### **Example**
 
@@ -116,12 +119,13 @@ _Reply:_
 }
 ``` 
 
-## **RequestGetMessages "(your url)/get_message"**
+## **RequestGetMessage**
 
 ### **Requested data**
 
- 1. HTTP method: GET
- 2. Chat title
+ 1. URL: "(your url)/get_message"
+ 2. HTTP method: GET
+ 3. Chat title
 
 ### **Example**
 
@@ -129,7 +133,7 @@ _Reply:_
 ```
 {
 	"chat"   : "admin",
-
+}
 ```
 
  > Data you receive  - ok:
@@ -141,12 +145,13 @@ _Reply:_
 ``` 
 
 
-## **RequestGetChats "(your url)/get_chats"**
+## **RequestGetChats**
 
 ### **Requested data**
 
- 1. HTTP method: GET
- 2. User login
+ 1. URL: "(your url)/get_chats"
+ 2. HTTP method: GET
+ 3. User login
 
 ### **Example**
 
@@ -162,5 +167,5 @@ _Reply:_
 _Status code:_  _Ok – 200_
 _Reply:_
 ```
-...
+	...
 ``` 
