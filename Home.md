@@ -28,7 +28,7 @@ _Reply:_
 ```
 {
 	"login" : "admin",
-	"id"  : "0"
+	"id"    : "0"
 }
 ``` 
  > Data you receive  _**(_if invalid login or password_)**_:
