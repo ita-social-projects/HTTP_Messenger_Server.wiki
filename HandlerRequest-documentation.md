@@ -3,7 +3,7 @@
 For all requests, you must send  **raw JSON**.
 If the program crashed with the exception: “Database error,” it is an internal server error.
 
-## **RequestLogin **
+## **RequestLogin**
 
 ### **Requested data**
 
