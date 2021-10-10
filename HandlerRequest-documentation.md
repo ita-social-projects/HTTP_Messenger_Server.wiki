@@ -15,29 +15,29 @@ If the program crashed with the exception: “Database error,” it is an intern
 
 > Data you send:
 ```
-	{
-		"login" : "admin",
-		"pass"  : "admin"
-	}
+{
+	"login" : "admin",
+	"pass"  : "admin"
+}
 ```
  > Data you receive  _**(if user exists)**_:
  
 _Status code:_  _Ok – 200_
 _Reply:_
 ```
-	{
-		"login" : "admin",
-		"id"  : "0"
-	}
+{
+	"login" : "admin",
+	"id"  : "0"
+}
 ``` 
  > Data you receive  _**(_if invalid login or password_)**_:
 
 _Status code:_  _Unauthorized – 401_
 _Reply:_
 ```
-	{
+{
 		"what": "Invalid login or password"
-	}
+}
 ```
 
 ## **RequestSignUp "(your url)/user/sign_up"**
@@ -52,10 +52,10 @@ _Reply:_
 
 > Data you send:
 ```
-	{
-		"login" : "admin",
-		"pass"  : "admin"
-	}
+{
+	"login" : "admin",
+	"pass"  : "admin"
+}
 ```
 
  > Data you receive  _**(if user exists)**_:
@@ -63,19 +63,19 @@ _Reply:_
 _Status code:_  _Bad request – 400_
 _Reply:_
 ```
-	{
-		"what": "User login \"admin\" already exist"
-	}
+{
+	"what": "User login \"admin\" already exist"
+}
 ``` 
  > Data you receive  _**(_if user doesn't exist_)**_:
 
 _Status code:_  _Ok – 200_
 _Reply:_
 ```
-	{
-		"Login": "admin",
-		"id": 0
-	}
+{
+	"Login": "admin",
+	"id": 0
+}
 ```
 
 ## **RequestSendMessages "(your url)user/send_message"**
@@ -91,11 +91,11 @@ _Reply:_
 
 > Data you send:
 ```
-	{
-		"login"   : "admin",
-		"sender"  : "0",
-		"chat"    : "1"
-	}
+{
+	"login"   : "admin",
+	"sender"  : "0",
+	"chat"    : "1"
+}
 ```
 
  > Data you receive  _**(if chat exists)**_:
@@ -111,9 +111,9 @@ _Reply:_
 _Status code:_  _Bad Request – 400_
 _Reply:_
 ```
-	{
-		"what": "User with id: 0 is not participant of the chat with id: 1"
-	}
+{
+	"what": "User with id: 0 is not participant of the chat with id: 1"
+}
 ``` 
 
 ## **RequestGetMessages "(your url)/get_message"**
@@ -127,9 +127,9 @@ _Reply:_
 
 > Data you send:
 ```
-	{
-		"chat"   : "admin",
-	}
+{
+	"chat"   : "admin",
+
 ```
 
  > Data you receive  - ok:
@@ -152,9 +152,9 @@ _Reply:_
 
 > Data you send:
 ```
-	{
-		"login"   : "admin",
-	}
+{
+	"login"   : "admin",
+}
 ```
 
  > Data you receive  - ok:
