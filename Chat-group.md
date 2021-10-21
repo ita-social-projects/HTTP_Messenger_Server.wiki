@@ -1,5 +1,3 @@
-# Chat group
-
 ## **GetChatParticipants**
 
   
