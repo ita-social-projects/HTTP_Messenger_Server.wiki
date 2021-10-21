@@ -1,8 +1,8 @@
-## **GetChatParticipants**
+# **GetChatParticipants**
 
   
 
-### **Requested data**
+## **Requested data**
 
   
 
@@ -13,7 +13,7 @@
 
   
 
-### **Example**
+## **Example**
 
   
 
@@ -68,11 +68,11 @@ _Reply:_
 }
 ```
 
-## **CreateNewChat**
+# **CreateNewChat**
 
   
 
-### **Requested data**
+## **Requested data**
 
   
 
@@ -83,7 +83,7 @@ _Reply:_
 4. Chat title
   
 
-### **Example**
+## **Example**
 
   
 
@@ -124,11 +124,11 @@ _Reply:_
 ```
 
 
-## **AddUser**
+# **AddUser**
 
   
 
-### **Requested data**
+## **Requested data**
 
   
 
@@ -141,7 +141,7 @@ _Reply:_
 
   
 
-### **Example**
+## **Example**
 
   
 
@@ -206,11 +206,11 @@ _Reply:_
 }
 ```
 
-## **LeaveChat**
+# **LeaveChat**
 
   
 
-### **Requested data**
+## **Requested data**
 
   
 
@@ -222,7 +222,7 @@ _Reply:_
 
   
 
-### **Example**
+## **Example**
 
   
 
