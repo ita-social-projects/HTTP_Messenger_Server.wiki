@@ -1,13 +1,13 @@
-## **Login**
+# **Login**
 
-### **Requested data**
+## **Requested data**
 
  1. URL: "(your url)/user/login"
  2. HTTP method: POST
  3. User login
  4. User password
 
-### **Example**
+## **Example**
 
 > Data you send:
 ```
@@ -36,16 +36,16 @@ _Reply:_
 }
 ```
 
- ## **SignUp**
+ # **SignUp**
 
-### **Requested data**
+## **Requested data**
 
  1. URL: "(your url)/user/sign_up"
  2. HTTP method: POST
  3. User login
  4. User password
 
-### **Example**
+## **Example**
 
 > Data you send:
 ```
@@ -76,16 +76,16 @@ _Reply:_
 }
 ``` 
 
- ## **ChangeLogin**
+ # **ChangeLogin**
 
-### **Requested data**
+## **Requested data**
 
   1. URL: "(your url)/user/change_login"
  2. HTTP method: POST
  3. Access Token
  4. User login (to change)
 
-### **Example**
+## **Example**
 
 > Data you send:
 ```
@@ -124,17 +124,17 @@ _Reply:_
 }
 ``` 
 
-## **ChangePassword**
+# **ChangePassword**
 
 
-### **Requested data**
+## **Requested data**
 
 1. URL: "(your url)/user/change_password"
 2. HTTP method: POST
 3. Current password
 4. New password
 
-### **Example**
+## **Example**
 
   
 
@@ -200,16 +200,16 @@ _Reply:_
 
 ```
 
-## **Logout**
+# **Logout**
 
-### **Requested data**
+## **Requested data**
 
 1. URL: "(your url)/user/logout"
 2. HTTP method: POST
 3. Acces token
 
 
-### **Example**
+## **Example**
 
   
 
@@ -240,27 +240,25 @@ _Status code:_  _Bad Request – 400_
 _Reply:_
 
 ```
-
 {
 
 "what": "Invalid access token"
 
 }
-
 ```
 
-## **FindUsers**
+# **FindUsers**
 
   
 
-### **Requested data**
+## **Requested data**
 
 1. URL: "(your url)/user/find_users"
 2. HTTP method: POST
 3. Acces token
 4. User login which you are looking for
 
-### **Example**
+## **Example**
 
   
 
@@ -315,11 +313,11 @@ _Reply:_
 }
 ```
 
-## **GetChats**
+# **GetChats**
 
   
 
-### **Requested data**
+## **Requested data**
 
   
 
@@ -328,7 +326,7 @@ _Reply:_
 2. HTTP method: POST
 3. Acces Token
 
-### **Example**
+## **Example**
 
   
 
