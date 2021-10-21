@@ -1,8 +1,8 @@
-## **SendMessage**
+# **SendMessage**
 
   
 
-### **Requested data**
+## **Requested data**
 
   
 
@@ -15,7 +15,7 @@
 
   
 
-### **Example**
+## **Example**
 
   
 
@@ -71,11 +71,11 @@ _Reply:_
 }
 ```
 
-## **GetMessage**
+# **GetMessage**
 
   
 
-### **Requested data**
+## **Requested data**
 
   
 
@@ -88,7 +88,7 @@ _Reply:_
 
   
 
-### **Example**
+## **Example**
 
   
 
