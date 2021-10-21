@@ -1,5 +1,3 @@
-# User group
-
 ## **Login**
 
 ### **Requested data**
